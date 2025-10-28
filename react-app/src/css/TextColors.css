@@ -1,0 +1,223 @@
+/* Text Shadow Utilities */
+.tShadow-0 {
+  text-shadow: none;
+}
+
+.tShadow-1 {
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.tShadow-2 {
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+.tShadow-3 {
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Text Color Utilities */
+.tColor-white {
+  color: #ffffff;
+}
+
+.tColor-black {
+  color: var(--text-primary);
+}
+
+.tColor-primary {
+  color: var(--primary-color);
+}
+
+.tColor-secondary {
+  color: var(--text-secondary);
+}
+
+.tColor-light {
+  color: var(--text-light);
+}
+
+.tColor-red {
+  color: var(--danger-color);
+}
+
+.tColor-green {
+  color: var(--success-color);
+}
+
+.tColor-yellow {
+  color: var(--accent-color);
+}
+
+.tColor-blue {
+  color: var(--info-color);
+}
+
+.tColor-gray {
+  color: var(--secondary-color);
+}
+
+/* Text Size Utilities */
+.tSize-xs {
+  font-size: 0.75rem;
+}
+
+.tSize-sm {
+  font-size: 0.875rem;
+}
+
+.tSize-base {
+  font-size: 1rem;
+}
+
+.tSize-lg {
+  font-size: 1.125rem;
+}
+
+.tSize-xl {
+  font-size: 1.25rem;
+}
+
+.tSize-2xl {
+  font-size: 1.5rem;
+}
+
+.tSize-3xl {
+  font-size: 1.875rem;
+}
+
+.tSize-4xl {
+  font-size: 2.25rem;
+}
+
+.tSize-5xl {
+  font-size: 3rem;
+}
+
+.tSize-6xl {
+  font-size: 3.75rem;
+}
+
+.tSize-7 {
+  font-size: small;
+}
+
+/* Font Weight Utilities */
+.tWeight-light {
+  font-weight: 300;
+}
+
+.tWeight-normal {
+  font-weight: 400;
+}
+
+.tWeight-medium {
+  font-weight: 500;
+}
+
+.tWeight-semibold {
+  font-weight: 600;
+}
+
+.tWeight-bold {
+  font-weight: 700;
+}
+
+.tWeight-extrabold {
+  font-weight: 800;
+}
+
+/* Text Alignment */
+.tAlign-left {
+  text-align: left;
+}
+
+.tAlign-center {
+  text-align: center;
+}
+
+.tAlign-right {
+  text-align: right;
+}
+
+.tAlign-justify {
+  text-align: justify;
+}
+
+/* Line Height Utilities */
+.tLeading-tight {
+  line-height: 1.25;
+}
+
+.tLeading-normal {
+  line-height: 1.5;
+}
+
+.tLeading-relaxed {
+  line-height: 1.625;
+}
+
+.tLeading-loose {
+  line-height: 2;
+}
+
+/* Letter Spacing */
+.tSpacing-tight {
+  letter-spacing: -0.025em;
+}
+
+.tSpacing-normal {
+  letter-spacing: 0;
+}
+
+.tSpacing-wide {
+  letter-spacing: 0.025em;
+}
+
+.tSpacing-wider {
+  letter-spacing: 0.05em;
+}
+
+.tSpacing-widest {
+  letter-spacing: 0.1em;
+}
+
+/* Page Breaks */
+.hr-1 {
+  color: var(--border-color);
+  opacity: 1;
+  border: none;
+  border-top: 2px solid var(--border-color);
+  margin: 2rem 0;
+}
+
+.hr-2 {
+  color: var(--primary-color);
+  opacity: 1;
+  border: none;
+  border-top: 1px solid var(--primary-color);
+  margin: 1.5rem 0;
+}
+
+.hr-gradient {
+  border: none;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--primary-color), transparent);
+  margin: 2rem 0;
+}
+
+/* Text Effects */
+.text-gradient {
+  background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.text-glow {
+  text-shadow: 0 0 10px rgba(37, 99, 235, 0.5);
+}
+
+.text-outline {
+  -webkit-text-stroke: 1px var(--primary-color);
+  -webkit-text-fill-color: transparent;
+}
